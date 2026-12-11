@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta del Mezcal - Ushaaru</title>
+  <meta name="description" content="Conoce el proceso artesanal del mezcal, desde la plantación del maguey hasta la degustación. Visita destilerías tradicionales y aprende de los maestros mez">
+  <meta property="og:title" content="Ruta del Mezcal - Ushaaru">
+  <meta property="og:description" content="Conoce el proceso artesanal del mezcal, desde la plantación del maguey hasta la degustación. Visita destilerías tradicionales y aprende de los maestros mez">
+  <meta property="og:image" content="img/tour-mezcal.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0d3b66">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/comun.css">
+  <link rel="stylesheet" href="css/tour.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/mapas.css">
+</head>
+<body class="con-barra">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Ushaaru, ir al inicio">
+      <img src="img/logo.png" alt="Logo de Ushaaru" width="66" height="52">
+      <span>USHAARU</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#tours">Tours</a></li>
+        <li><a href="index.html#traslados">Traslados</a></li>
+        <li><a href="todosServicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="index.html#cotizar" class="btn-nav">Cotizar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="tour-pagina" style="background-image: url('img/mezcal.jpg');">
+    <section class="tour-info">
+      <h1>Ruta del Mezcal</h1>
+      <img src="img/tour-mezcal.jpg" alt="Ruta del Mezcal" width="1400" height="520">
+      <p class="descripcion">Conoce el proceso artesanal del mezcal, desde la plantación del maguey hasta la degustación. Visita destilerías tradicionales y aprende de los maestros mezcaleros.</p>
+
+      <div class="tour-columnas">
+        <div class="itinerario">
+          <h2>Itinerario</h2>
+          <ul>
+            <li>Salida desde Oaxaca de Juárez</li>
+            <li>Visita a campos de agave</li>
+            <li>Recorrido por fábricas de mezcal artesanal</li>
+            <li>Degustación de mezcales</li>
+            <li>Regreso a Oaxaca</li>
+          </ul>
+        </div>
+        <div class="info-extra">
+          <h2>Detalles del tour</h2>
+          <ul>
+            <li>🕓 Duración: 6 horas</li>
+            <li>🥃 Degustaciones incluidas</li>
+            <li>🚐 Transporte turístico</li>
+            <li>🧭 Guía certificado</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ruta" data-ruta="mezcal">
+        <h2>Nuestra ruta</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 47 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>38 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>1 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>Santiago Matatlán · campos de agave y palenques</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+
+      <div class="tour-acciones">
+      <a href="https://wa.me/529516564352?text=Hola%2C%20me%20interesa%20la%20Ruta%20del%20Mezcal%20de%20Ushaaru." target="_blank" rel="noopener" class="btn-whatsapp">
+        <i class="fa-brands fa-whatsapp"></i> Reservar por WhatsApp
+      </a>
+      <a href="index.html?servicio=tour-mezcal#cotizar" class="btn-cotizar"><i class="fa-solid fa-calculator"></i> Cotizar con fecha y personas</a>
+      </div>
+      <a href="todosServicios.html" class="enlace-servicios">Ver todos los servicios y precios →</a>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-cta">
+      <div>
+        <h3>¿Listo para conocer Oaxaca?</h3>
+        <p>Cotiza tu tour o traslado en menos de un minuto.</p>
+      </div>
+      <a href="index.html#cotizar" class="footer-cta-btn"><i class="fa-solid fa-calculator"></i> Cotizar ahora</a>
+    </div>
+
+    <div class="footer-container">
+
+      <div class="footer-logo">
+        <a href="index.html" class="footer-marca">
+          <img src="img/logo.png" alt="" width="64" height="50" loading="lazy">
+          <span>USHAARU</span>
+        </a>
+        <p>Transporte turístico en Oaxaca. Viaja seguro, cómodo y con estilo por los Valles Centrales, la Sierra y la Costa.</p>
+        <div class="redes">
+          <a href="https://wa.me/529516564352" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=100057326654415" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="tel:+529516564352" aria-label="Llamar"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#tours">Tours</a></li>
+          <li><a href="index.html#traslados">Traslados</a></li>
+          <li><a href="todosServicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Tours populares</h4>
+        <ul>
+          <li><a href="hierve.html">Hierve el Agua</a></li>
+          <li><a href="mont.html">Monte Albán</a></li>
+          <li><a href="mitla.html">Mitla</a></li>
+          <li><a href="mezcal.html">Ruta del Mezcal</a></li>
+          <li><a href="playa.html">Playas de Oaxaca</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contacto">
+        <h4>Contacto</h4>
+        <p><a href="https://wa.me/529516564352" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></p>
+        <p><a href="tel:+529516564352"><i class="fa-solid fa-phone"></i>+52 951 656 4352</a></p>
+        <p><a href="https://www.facebook.com/profile.php?id=100057326654415" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a></p>
+        <p><i class="fa-solid fa-location-dot"></i>Oaxaca de Juárez, Oax.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+      <p>© <span id="anio">2026</span> USHAARU Transportes. Todos los derechos reservados.</p>
+      <p class="footer-legal">
+        <a href="nosotros.html#politicas">Políticas de servicio</a>
+        <span aria-hidden="true">·</span>
+        <a href="nosotros.html#privacidad">Privacidad</a>
+        <span aria-hidden="true">·</span>
+        <span>Hecho en Oaxaca, México</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- VOLVER ARRIBA -->
+  <button type="button" class="arriba" id="arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/529516564352?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20Ushaaru." class="wa-flotante" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+
+  <!-- BARRA DE RESERVA (celular) -->
+  <div class="barra-movil">
+    <div class="barra-precio"><small>Precio</small><strong>A cotizar</strong></div>
+    <a href="index.html?servicio=tour-mezcal#cotizar" class="barra-cotizar">Cotizar</a>
+    <a href="https://wa.me/529516564352?text=Hola%2C%20me%20interesa%20la%20Ruta%20del%20Mezcal%20de%20Ushaaru." class="barra-wa" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/rutas.js"></script>
+  <script src="js/mapas.js"></script>
+</body>
+</html>
