@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios y precios - Ushaaru</title>
+  <meta name="description" content="Precios de tours en Oaxaca con Ushaaru: Hierve el Agua, Monte Albán, Ocotlán, Sierra Norte, Puerto Escondido, Grutas y San José del Pacífico. Urban para 14 pasajeros.">
+  <meta property="og:title" content="Servicios y precios - Ushaaru">
+  <meta property="og:description" content="Precios de tours en Oaxaca con Ushaaru: Hierve el Agua, Monte Albán, Ocotlán, Sierra Norte, Puerto Escondido, Grutas y San José del Pacífico. Urban para 14 pasajeros.">
+  <meta property="og:image" content="img/servicio-hierve.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0d3b66">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/comun.css">
+  <link rel="stylesheet" href="css/servicios.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/mapas.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Ushaaru, ir al inicio">
+      <img src="img/logo.png" alt="Logo de Ushaaru" width="66" height="52">
+      <span>USHAARU</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#tours">Tours</a></li>
+        <li><a href="index.html#traslados">Traslados</a></li>
+        <li><a href="todosServicios.html" class="activo" aria-current="page">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="index.html#cotizar" class="btn-nav">Cotizar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="servicios" id="servicios">
+    <h1>Servicios</h1>
+    <p class="subtitulo">Todos los servicios se cotizan por grupo o por vehículo</p>
+
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-hierve.jpg" alt="Hierve el Agua" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>Hierve el Agua - Tour</h2>
+        <p><strong>Descripción:</strong> Hierve el Agua es un sitio natural famoso por sus cascadas petrificadas y pozas en las montañas de Oaxaca. Un lugar único con vistas impresionantes y aguas minerales.</p>
+        <ul>
+          <li>Vehículo: Urban 14 pasajeros</li>
+          <li>Duración: 8 horas | Salida recomendada: 8:00 am</li>
+          <li>Solo transporte: <span class="precio">$5,200 MXN</span></li>
+          <li>Con guía (inglés/español): <span class="precio">$5,900 MXN</span></li>
+          <li class="nota">Precios por vehículo. No incluyen entradas ni alimentos.</li>
+        </ul>
+        <p><strong>Lugares a visitar:</strong> Árbol del Tule, tapetes de lana, fábrica de mezcal, zona arqueológica de Mitla, Hierve el Agua y 1 hora de comida (bufé).</p>
+        <div class="acciones-servicio">
+          <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20tour%20Hierve%20el%20Agua." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <button type="button" class="btn-ruta" aria-expanded="false" aria-controls="ruta-hierve"><i class="fa-solid fa-route"></i> <span class="txt">Ver ruta en el mapa</span> <i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <div class="ruta-panel" id="ruta-hierve" hidden>
+      <div class="ruta" data-ruta="hierve">
+        <h2>Ruta del tour</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 96 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>1 h 46 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>5 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>Árbol del Tule</span></li>
+            <li><span class="num-parada">2</span><span>Teotitlán del Valle · tapetes de lana</span></li>
+            <li><span class="num-parada">3</span><span>Santiago Matatlán · fábrica de mezcal</span></li>
+            <li><span class="num-parada">4</span><span>Zona arqueológica de Mitla</span></li>
+            <li><span class="num-parada">5</span><span>Hierve el Agua</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+      </div>
+    </article>
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-monte.jpg" alt="Monte Albán" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>Monte Albán - Tour</h2>
+        <p><strong>Descripción:</strong> Monte Albán es una de las zonas arqueológicas más importantes de México, antigua capital zapoteca situada en una colina con vistas panorámicas de los valles de Oaxaca.</p>
+        <ul>
+          <li>Vehículo: Urban 14 pasajeros</li>
+          <li>Duración: 6 horas | Salida recomendada: 8:00 am</li>
+          <li>Solo transporte: <span class="precio">$4,200 MXN</span></li>
+          <li>Con guía (inglés/español): <span class="precio">$5,200 MXN</span></li>
+          <li class="nota">Precios por vehículo. No incluyen entradas ni alimentos.</li>
+        </ul>
+        <p><strong>Lugares a visitar:</strong> Monte Albán, alebrijes, barro negro y 1 hora de comida.</p>
+        <div class="acciones-servicio">
+          <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20tour%20Monte%20Alb%C3%A1n." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <button type="button" class="btn-ruta" aria-expanded="false" aria-controls="ruta-monte"><i class="fa-solid fa-route"></i> <span class="txt">Ver ruta en el mapa</span> <i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <div class="ruta-panel" id="ruta-monte" hidden>
+      <div class="ruta" data-ruta="monte">
+        <h2>Ruta del tour</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 33 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>54 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>3 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>Zona arqueológica de Monte Albán</span></li>
+            <li><span class="num-parada">2</span><span>San Antonio Arrazola · alebrijes</span></li>
+            <li><span class="num-parada">3</span><span>San Bartolo Coyotepec · barro negro</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+      </div>
+    </article>
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-ocotlan.jpg" alt="Ocotlán" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>Ocotlán - Tour</h2>
+        <p><strong>Descripción:</strong> Ocotlán es un colorido pueblo conocido por su artesanía, su mercado gastronómico y el arte del barro negro y los alebrijes oaxaqueños.</p>
+        <ul>
+          <li>Vehículo: Urban 14 pasajeros</li>
+          <li>Duración: 8 horas | Salida recomendada: 8:00 am</li>
+          <li>Solo transporte: <span class="precio">$4,200 MXN</span></li>
+          <li>Con guía (inglés/español): <span class="precio">$5,200 MXN</span></li>
+          <li class="nota">Precios por vehículo. No incluyen entradas ni alimentos.</li>
+        </ul>
+        <p><strong>Lugares a visitar:</strong> Barro negro, alebrijes, telar de cintura, mercado gastronómico y 1 hora de comida.</p>
+        <div class="acciones-servicio">
+          <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20deseo%20informaci%C3%B3n%20del%20tour%20Ocotl%C3%A1n." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <button type="button" class="btn-ruta" aria-expanded="false" aria-controls="ruta-ocotlan"><i class="fa-solid fa-route"></i> <span class="txt">Ver ruta en el mapa</span> <i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <div class="ruta-panel" id="ruta-ocotlan" hidden>
+      <div class="ruta" data-ruta="ocotlan">
+        <h2>Ruta del tour</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 56 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>1 h 30 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>4 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>San Bartolo Coyotepec · barro negro</span></li>
+            <li><span class="num-parada">2</span><span>San Martín Tilcajete · alebrijes</span></li>
+            <li><span class="num-parada">3</span><span>Santo Tomás Jalieza · telar de cintura</span></li>
+            <li><span class="num-parada">4</span><span>Ocotlán de Morelos · mercado</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+      </div>
+    </article>
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-sierra-norte.jpg" alt="Sierra Norte" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>Sierra Norte</h2>
+        <p><strong>Descripción:</strong> La Sierra Norte de Oaxaca ofrece naturaleza exuberante, senderismo y ecoturismo en comunidades zapotecas.</p>
+        <ul>
+          <li>Vehículo: Urban 14 pasajeros</li>
+          <li>Duración: 9 horas | Salida recomendada: 7:00 am</li>
+          <li>Solo transporte: <span class="precio">$6,250 MXN</span></li>
+          <li class="nota">Precios por vehículo. No incluyen entradas ni alimentos.</li>
+        </ul>
+        <p><strong>Lugares a visitar:</strong> Elaboración de molinillo, Guelatao (laguna y casa de Benito Juárez) y mirador de cristal.</p>
+        <div class="acciones-servicio">
+          <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20me%20interesa%20el%20tour%20Sierra%20Norte." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <button type="button" class="btn-ruta" aria-expanded="false" aria-controls="ruta-sierra"><i class="fa-solid fa-route"></i> <span class="txt">Ver ruta en el mapa</span> <i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <div class="ruta-panel" id="ruta-sierra" hidden>
+      <div class="ruta" data-ruta="sierra">
+        <h2>Ruta del tour</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 69 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>1 h 19 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>2 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>Guelatao · laguna y casa de Benito Juárez</span></li>
+            <li><span class="num-parada">2</span><span>Mirador de Cristal · Ixtlán de Juárez</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+      </div>
+    </article>
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-puerto-escondido.jpg" alt="Puerto Escondido" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>Puerto Escondido</h2>
+        <p><strong>Descripción:</strong> Puerto Escondido es una de las playas más hermosas de Oaxaca, conocida por su ambiente relajado, el surf y sus aguas cristalinas.</p>
+        <ul>
+          <li>Vehículo: Urban 14 pasajeros</li>
+          <li>Duración: 10 a 12 horas | Salida recomendada: 5:00 am</li>
+          <li>Solo transporte: <span class="precio">$9,500 MXN</span></li>
+          <li><em>Movimientos adicionales incrementan el precio.</em></li>
+          <li class="nota">Precios por vehículo. No incluyen entradas ni alimentos.</li>
+        </ul>
+        <p><strong>Opciones:</strong> Viaje preprogramado o personalizado según el itinerario del cliente.</p>
+        <div class="acciones-servicio">
+          <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20del%20tour%20a%20Puerto%20Escondido." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <button type="button" class="btn-ruta" aria-expanded="false" aria-controls="ruta-puerto"><i class="fa-solid fa-route"></i> <span class="txt">Ver ruta en el mapa</span> <i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <div class="ruta-panel" id="ruta-puerto" hidden>
+      <div class="ruta" data-ruta="puerto">
+        <h2>Ruta del tour</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 195 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>2 h 57 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>3 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>Playa Carrizalillo</span></li>
+            <li><span class="num-parada">2</span><span>Puerto Angelito</span></li>
+            <li><span class="num-parada">3</span><span>Playa Zicatela</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+      </div>
+    </article>
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-grutas.jpg" alt="Grutas" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>Grutas - Tour</h2>
+        <p><strong>Descripción:</strong> Las grutas de Oaxaca son formaciones naturales impresionantes con estalactitas y estalagmitas, ideales para los amantes de la aventura.</p>
+        <ul>
+          <li>Vehículo: Urban 14 pasajeros</li>
+          <li>Duración: 8 a 10 horas | Salida recomendada: 7:00 am</li>
+          <li>Solo transporte: <span class="precio">$6,200 MXN</span></li>
+          <li class="nota">Precios por vehículo. No incluyen entradas ni alimentos.</li>
+        </ul>
+        <p><strong>Lugares a visitar:</strong> Grutas, cenote, fábrica de mezcal y ciclismo (actividad adicional).</p>
+        <div class="acciones-servicio">
+          <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20tour%20a%20las%20Grutas." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp</a>
+          <button type="button" class="btn-ruta" aria-expanded="false" aria-controls="ruta-grutas"><i class="fa-solid fa-route"></i> <span class="txt">Ver ruta en el mapa</span> <i class="fa-solid fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <div class="ruta-panel" id="ruta-grutas" hidden>
+      <div class="ruta" data-ruta="grutas">
+        <h2>Ruta del tour</h2>
+        <p class="ruta-resumen">
+          <span><i class="fa-solid fa-road"></i>Aprox. 76 km de ida</span>
+          <span><i class="fa-regular fa-clock"></i>1 h 15 min de manejo</span>
+          <span><i class="fa-solid fa-location-dot"></i>1 paradas</span>
+        </p>
+        <div class="ruta-grid">
+          <div class="ruta-mapa-caja">
+            <div class="ruta-mapa" role="region" aria-label="Mapa de la ruta"></div>
+            <button type="button" class="btn-mover-mapa"><i class="fa-solid fa-hand"></i> Mover mapa</button>
+          </div>
+          <ol class="ruta-paradas">
+            <li><span class="num-parada salida"><i class="fa-solid fa-house"></i></span><span>Salida: Oaxaca de Juárez (Zócalo)</span></li>
+            <li><span class="num-parada">1</span><span>San Sebastián de las Grutas · grutas y cenote</span></li>
+          </ol>
+        </div>
+        <p class="ruta-nota">Toca una parada para verla en el mapa. Ruta aproximada: puede ajustarse según el tráfico o tus preferencias.</p>
+      </div>
+      </div>
+    </article>
+    <article class="card-servicio">
+      <div class="foto">
+        <img src="img/servicio-san-jose.jpg" alt="San José del Pacífico" loading="lazy" width="900" height="720">
+      </div>
+      <div class="info-servicio">
+        <h2>San José del Pacífico (Ecoturismo)</h2>
+        <p>Este servicio requiere un itinerario personalizado para cotizar un precio real, según el tipo de actividad y la estancia deseada.</p>
+        <a class="btn-whatsapp" href="https://wa.me/529516564352?text=Hola%2C%20quiero%20planear%20mi%20viaje%20a%20San%20Jos%C3%A9%20del%20Pac%C3%ADfico." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-cta">
+      <div>
+        <h3>¿Listo para conocer Oaxaca?</h3>
+        <p>Cotiza tu tour o traslado en menos de un minuto.</p>
+      </div>
+      <a href="index.html#cotizar" class="footer-cta-btn"><i class="fa-solid fa-calculator"></i> Cotizar ahora</a>
+    </div>
+
+    <div class="footer-container">
+
+      <div class="footer-logo">
+        <a href="index.html" class="footer-marca">
+          <img src="img/logo.png" alt="" width="64" height="50" loading="lazy">
+          <span>USHAARU</span>
+        </a>
+        <p>Transporte turístico en Oaxaca. Viaja seguro, cómodo y con estilo por los Valles Centrales, la Sierra y la Costa.</p>
+        <div class="redes">
+          <a href="https://wa.me/529516564352" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=100057326654415" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="tel:+529516564352" aria-label="Llamar"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#tours">Tours</a></li>
+          <li><a href="index.html#traslados">Traslados</a></li>
+          <li><a href="todosServicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Tours populares</h4>
+        <ul>
+          <li><a href="hierve.html">Hierve el Agua</a></li>
+          <li><a href="mont.html">Monte Albán</a></li>
+          <li><a href="mitla.html">Mitla</a></li>
+          <li><a href="mezcal.html">Ruta del Mezcal</a></li>
+          <li><a href="playa.html">Playas de Oaxaca</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contacto">
+        <h4>Contacto</h4>
+        <p><a href="https://wa.me/529516564352" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></p>
+        <p><a href="tel:+529516564352"><i class="fa-solid fa-phone"></i>+52 951 656 4352</a></p>
+        <p><a href="https://www.facebook.com/profile.php?id=100057326654415" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a></p>
+        <p><i class="fa-solid fa-location-dot"></i>Oaxaca de Juárez, Oax.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+      <p>© <span id="anio">2026</span> USHAARU Transportes. Todos los derechos reservados.</p>
+      <p class="footer-legal">
+        <a href="nosotros.html#politicas">Políticas de servicio</a>
+        <span aria-hidden="true">·</span>
+        <a href="nosotros.html#privacidad">Privacidad</a>
+        <span aria-hidden="true">·</span>
+        <span>Hecho en Oaxaca, México</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- VOLVER ARRIBA -->
+  <button type="button" class="arriba" id="arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/529516564352?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20Ushaaru." class="wa-flotante" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+
+  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/rutas.js"></script>
+  <script src="js/mapas.js"></script>
+</body>
+</html>

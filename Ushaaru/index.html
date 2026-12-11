@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ushaaru - Transporte turístico en Oaxaca</title>
+  <meta name="description" content="Ushaaru: transporte turístico en Oaxaca. Tours a Hierve el Agua, Monte Albán, Mitla, Ruta del Mezcal y playas, traslados al aeropuerto y viajes personalizados.">
+  <meta property="og:title" content="Ushaaru - Transporte turístico en Oaxaca">
+  <meta property="og:description" content="Ushaaru: transporte turístico en Oaxaca. Tours a Hierve el Agua, Monte Albán, Mitla, Ruta del Mezcal y playas, traslados al aeropuerto y viajes personalizados.">
+  <meta property="og:image" content="img/inicio-urban.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0d3b66">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/comun.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/mapas.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="Ushaaru, ir al inicio">
+      <img src="img/logo.png" alt="Logo de Ushaaru" width="66" height="52">
+      <span>USHAARU</span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html" class="activo" aria-current="page">Inicio</a></li>
+        <li><a href="index.html#tours">Tours</a></li>
+        <li><a href="index.html#traslados">Traslados</a></li>
+        <li><a href="todosServicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="index.html#cotizar" class="btn-nav">Cotizar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PORTADA -->
+    <section id="inicio" class="inicio">
+      <div class="contenido-inicio">
+        <h1>Bienvenido a Ushaaru</h1>
+        <p>Somos una empresa dedicada al transporte turístico de calidad, conectando destinos y creando experiencias inolvidables.
+          Ofrecemos comodidad, puntualidad y atención personalizada para todos nuestros viajeros.</p>
+        <div class="botones-inicio">
+          <a href="#cotizar" class="btn-principal btn-dorado"><i class="fa-solid fa-calculator"></i> Cotiza tu viaje</a>
+          <a href="todosServicios.html" class="btn-principal">Ver servicios y precios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOURS -->
+    <section id="tours" class="tours">
+      <h2 class="titulo-seccion">Tours destacados</h2>
+
+      <div class="slider-container">
+        <button class="slider-btn prev" aria-label="Tour anterior">&#10094;</button>
+
+        <div class="slider">
+        <a href="hierve.html" class="card">
+          <div class="card-img">
+            <img src="img/hierve-el-agua.jpg" alt="Tour Hierve el Agua" loading="lazy" width="300" height="220">
+          </div>
+          <div class="card-content">
+            <h3>Hierve el Agua</h3>
+            <p>Disfruta de las cascadas petrificadas y la naturaleza única de Oaxaca.</p>
+          </div>
+        </a>
+        <a href="mitla.html" class="card">
+          <div class="card-img">
+            <img src="img/mitla.jpg" alt="Tour Mitla" loading="lazy" width="300" height="220">
+          </div>
+          <div class="card-content">
+            <h3>Mitla</h3>
+            <p>Descubre la historia zapoteca con un recorrido por sus ruinas y mercados.</p>
+          </div>
+        </a>
+        <a href="mont.html" class="card">
+          <div class="card-img">
+            <img src="img/monte-alban.jpg" alt="Tour Monte Albán" loading="lazy" width="300" height="220">
+          </div>
+          <div class="card-content">
+            <h3>Monte Albán</h3>
+            <p>Explora la antigua ciudad zapoteca y sus impresionantes vistas panorámicas.</p>
+          </div>
+        </a>
+        <a href="playa.html" class="card">
+          <div class="card-img">
+            <img src="img/playa-carrizalillo.jpg" alt="Tour Playas Oaxaqueñas" loading="lazy" width="300" height="220">
+          </div>
+          <div class="card-content">
+            <h3>Playas Oaxaqueñas</h3>
+            <p>Relájate en las hermosas playas de Puerto Escondido.</p>
+          </div>
+        </a>
+        <a href="mezcal.html" class="card">
+          <div class="card-img">
+            <img src="img/mezcal.jpg" alt="Tour Ruta del Mezcal" loading="lazy" width="300" height="220">
+          </div>
+          <div class="card-content">
+            <h3>Ruta del Mezcal</h3>
+            <p>Conoce el proceso artesanal del mezcal en pueblos tradicionales.</p>
+          </div>
+        </a>
+        </div>
+
+        <button class="slider-btn next" aria-label="Tour siguiente">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- TRASLADOS -->
+    <section id="traslados" class="traslados">
+      <div class="traslado-contenido">
+        <h2>Traslados disponibles</h2>
+        <ul>
+          <li><i class="fa-solid fa-plane-arrival"></i>Aeropuerto ➜ Hotel</li>
+          <li><i class="fa-solid fa-champagne-glasses"></i>Aeropuerto ➜ Evento</li>
+          <li><i class="fa-solid fa-hotel"></i>Hotel ➜ Evento</li>
+        </ul>
+        <p>Servicio privado y puntual con unidades cómodas, seguras y conductores certificados.</p>
+        <a href="https://wa.me/529516564352?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20traslado." target="_blank" rel="noopener" class="btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp
+        </a>
+      </div>
+      <div class="traslado-imagen" role="img" aria-label="Camioneta de Ushaaru para traslados"></div>
+    </section>
+
+    <!-- VIAJES PERSONALIZADOS -->
+    <section id="eventos" class="eventos">
+      <div class="eventos-contenido">
+        <h2>Viajes personalizados</h2>
+        <p>Ofrecemos transporte especializado para bodas, congresos, conciertos y excursiones privadas.
+          Disfruta de un servicio confiable y adaptado a tus necesidades.</p>
+        <a href="https://wa.me/529516564352?text=Hola%2C%20me%20interesa%20un%20viaje%20personalizado.%20%C2%BFPodr%C3%ADa%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Contáctanos
+        </a>
+      </div>
+    </section>
+
+    <!-- COTIZADOR -->
+    <section id="cotizar" class="cotizar">
+      <h2 class="titulo-seccion">Cotiza tu viaje</h2>
+      <p class="cotizar-intro">Llena los datos y te abrimos WhatsApp con tu solicitud lista para enviar. Sin compromiso.</p>
+
+      <div class="cotizar-grid">
+        <form class="cotizar-form" id="form-cotizar" novalidate>
+          <div class="campo campo-completo">
+            <label for="c-servicio">Servicio *</label>
+            <select id="c-servicio" name="servicio" required>
+              <option value="" disabled selected>Elige un servicio…</option>
+              <optgroup label="Traslados">
+                <option value="traslado-aeropuerto-hotel">Traslado Aeropuerto ➜ Hotel</option>
+                <option value="traslado-aeropuerto-evento">Traslado Aeropuerto ➜ Evento</option>
+                <option value="traslado-hotel-evento">Traslado Hotel ➜ Evento</option>
+              </optgroup>
+              <optgroup label="Tours">
+                <option value="tour-hierve" data-precio="5200" data-guia="5900">Tour Hierve el Agua</option>
+                <option value="tour-monte" data-precio="4200" data-guia="5200">Tour Monte Albán</option>
+                <option value="tour-ocotlan" data-precio="4200" data-guia="5200">Tour Ocotlán</option>
+                <option value="tour-mitla">Tour Mitla</option>
+                <option value="tour-mezcal">Ruta del Mezcal</option>
+                <option value="tour-sierra" data-precio="6250">Sierra Norte</option>
+                <option value="tour-grutas" data-precio="6200">Grutas</option>
+                <option value="tour-puerto" data-precio="9500">Puerto Escondido</option>
+              </optgroup>
+              <optgroup label="Otros">
+                <option value="san-jose">San José del Pacífico (Ecoturismo)</option>
+                <option value="personalizado">Viaje personalizado (boda, congreso, evento…)</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="c-fecha">Fecha *</label>
+            <input type="date" id="c-fecha" name="fecha" required aria-describedby="ayuda-fecha">
+          </div>
+
+          <div class="campo">
+            <label for="c-hora">Hora aproximada</label>
+            <input type="time" id="c-hora" name="hora">
+          </div>
+
+          <p class="ayuda campo-completo" id="ayuda-fecha"><i class="fa-regular fa-calendar-check"></i> Reserva con 2 días de anticipación.</p>
+
+          <div class="campo">
+            <label for="c-personas">Número de personas *</label>
+            <div class="contador">
+              <button type="button" class="menos" aria-label="Quitar una persona">−</button>
+              <input type="number" id="c-personas" name="personas" min="1" max="60" value="2" required>
+              <button type="button" class="mas" aria-label="Agregar una persona">+</button>
+            </div>
+          </div>
+
+          <div class="campo campo-guia" id="campo-guia" hidden>
+            <span class="etiqueta">Guía</span>
+            <label class="switch">
+              <input type="checkbox" id="c-guia" name="guia">
+              <span class="slider-switch"></span>
+              <span class="switch-texto">Con guía (inglés / español)</span>
+            </label>
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="c-lugar">Lugar de recogida</label>
+            <div class="lugar-fila">
+              <input type="text" id="c-lugar" name="lugar" placeholder="Hotel, aeropuerto, dirección…" autocomplete="street-address">
+              <button type="button" class="btn-elegir-mapa" id="btn-elegir-mapa" aria-haspopup="dialog"><i class="fa-solid fa-map-location-dot"></i><span class="txt-largo">Elegir en el mapa</span><span class="sr-only">Elegir en el mapa</span></button>
+            </div>
+            <input type="hidden" id="c-lat" name="lat">
+            <input type="hidden" id="c-lng" name="lng">
+            <span class="chip-ubicacion" id="chip-ubicacion" hidden><i class="fa-solid fa-circle-check"></i> Ubicación marcada · <a href="#" target="_blank" rel="noopener">ver</a> · <a href="javascript:void(0)" class="quitar">quitar</a></span>
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="c-nombre">Tu nombre</label>
+            <input type="text" id="c-nombre" name="nombre" placeholder="¿Cómo te llamas?" autocomplete="name">
+          </div>
+
+          <div class="campo campo-completo">
+            <label for="c-comentarios">Comentarios</label>
+            <textarea id="c-comentarios" name="comentarios" rows="3" placeholder="Número de vuelo, equipaje, niños, paradas extra…"></textarea>
+          </div>
+
+          <div class="estimado" id="estimado" aria-live="polite">
+            <i class="fa-solid fa-calculator"></i>
+            <span id="estimado-texto">Elige un servicio para ver el precio estimado.</span>
+          </div>
+
+          <p class="form-error" id="form-error" role="alert"></p>
+
+          <button type="submit" class="btn-whatsapp btn-enviar">
+            <i class="fa-brands fa-whatsapp"></i> Enviar cotización por WhatsApp
+          </button>
+        </form>
+
+        <aside class="cotizar-info">
+          <h3>¿Por qué viajar con Ushaaru?</h3>
+          <ul class="ventajas">
+            <li><i class="fa-solid fa-shuttle-van"></i><span><strong>Urban para 14 pasajeros</strong> cómodas y aseguradas</span></li>
+            <li><i class="fa-solid fa-clock"></i><span><strong>Puntualidad</strong> en cada traslado</span></li>
+            <li><i class="fa-solid fa-user-tie"></i><span><strong>Conductores certificados</strong> y trato profesional</span></li>
+            <li><i class="fa-solid fa-route"></i><span><strong>Itinerarios a tu medida</strong> por todo Oaxaca</span></li>
+          </ul>
+          <div class="mapa">
+            <iframe title="Mapa de Oaxaca de Juárez" src="https://maps.google.com/maps?q=Oaxaca%20de%20Ju%C3%A1rez%2C%20Oaxaca&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <p class="zona"><i class="fa-solid fa-location-dot"></i> Salidas desde Oaxaca de Juárez</p>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-cta">
+      <div>
+        <h3>¿Listo para conocer Oaxaca?</h3>
+        <p>Cotiza tu tour o traslado en menos de un minuto.</p>
+      </div>
+      <a href="index.html#cotizar" class="footer-cta-btn"><i class="fa-solid fa-calculator"></i> Cotizar ahora</a>
+    </div>
+
+    <div class="footer-container">
+
+      <div class="footer-logo">
+        <a href="index.html" class="footer-marca">
+          <img src="img/logo.png" alt="" width="64" height="50" loading="lazy">
+          <span>USHAARU</span>
+        </a>
+        <p>Transporte turístico en Oaxaca. Viaja seguro, cómodo y con estilo por los Valles Centrales, la Sierra y la Costa.</p>
+        <div class="redes">
+          <a href="https://wa.me/529516564352" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=100057326654415" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="tel:+529516564352" aria-label="Llamar"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#tours">Tours</a></li>
+          <li><a href="index.html#traslados">Traslados</a></li>
+          <li><a href="todosServicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Tours populares</h4>
+        <ul>
+          <li><a href="hierve.html">Hierve el Agua</a></li>
+          <li><a href="mont.html">Monte Albán</a></li>
+          <li><a href="mitla.html">Mitla</a></li>
+          <li><a href="mezcal.html">Ruta del Mezcal</a></li>
+          <li><a href="playa.html">Playas de Oaxaca</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contacto">
+        <h4>Contacto</h4>
+        <p><a href="https://wa.me/529516564352" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></p>
+        <p><a href="tel:+529516564352"><i class="fa-solid fa-phone"></i>+52 951 656 4352</a></p>
+        <p><a href="https://www.facebook.com/profile.php?id=100057326654415" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i>Facebook</a></p>
+        <p><i class="fa-solid fa-location-dot"></i>Oaxaca de Juárez, Oax.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+      <p>© <span id="anio">2026</span> USHAARU Transportes. Todos los derechos reservados.</p>
+      <p class="footer-legal">
+        <a href="nosotros.html#politicas">Políticas de servicio</a>
+        <span aria-hidden="true">·</span>
+        <a href="nosotros.html#privacidad">Privacidad</a>
+        <span aria-hidden="true">·</span>
+        <span>Hecho en Oaxaca, México</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- VOLVER ARRIBA -->
+  <button type="button" class="arriba" id="arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/529516564352?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20Ushaaru." class="wa-flotante" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+
+  <!-- SELECTOR DE PUNTO DE RECOGIDA -->
+  <div class="mapa-modal" id="mapa-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-mapa" hidden>
+    <div class="mapa-modal-caja">
+      <div class="mapa-modal-cabecera">
+        <h3 id="titulo-mapa"><i class="fa-solid fa-location-dot"></i> ¿Dónde te recogemos?</h3>
+        <button type="button" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form class="buscador" role="search">
+        <input type="search" placeholder="Busca tu hotel, colonia o dirección" aria-label="Buscar lugar">
+        <button type="submit" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <ul class="resultados" hidden></ul>
+      </form>
+      <div class="picker-caja">
+        <div id="picker"></div>
+        <div class="pin-centro" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+        <button type="button" class="btn-mi-ubicacion"><i class="fa-solid fa-location-crosshairs"></i> Mi ubicación</button>
+      </div>
+      <div class="mapa-modal-pie">
+        <p class="direccion-elegida"><small>Mueve el mapa para colocar el pin en tu punto de recogida.</small></p>
+        <button type="button" class="btn-confirmar"><i class="fa-solid fa-check"></i> Confirmar ubicación</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/rutas.js"></script>
+  <script src="js/mapas.js"></script>
+</body>
+</html>
